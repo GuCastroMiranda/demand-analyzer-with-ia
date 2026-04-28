@@ -1,0 +1,9 @@
+streamlit
+google-cloud-aiplatform
+python-dotenv
+requests
+selenium
+pandas
+plotly
+st-copy-to-clipboard
+pathlib

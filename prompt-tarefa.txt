@@ -1,0 +1,9 @@
+**ANÁLISE DE DEMANDA**
+
+**MANIFESTAÇÃO DO CIDADÃO:**
+"""
+[Aqui você insere o texto completo da manifestação do cidadão que veio do NUP]
+"""
+
+**INSTRUÇÃO:**
+Analise a manifestação acima e gere a saída em formato JSON, conforme suas diretrizes.

@@ -1,0 +1,22 @@
+# Python
+__pycache__/
+*.pyc
+
+# Ambiente Virtual
+.venv/
+venv/
+
+# Environment variables (CRÍTICO)
+.env
+
+# Banco de Dados
+*.db
+manifestacoes*.db
+
+# IDE / Editor specific
+.vscode/
+.idea/
+
+# Sistema
+.DS_Store
+Thumbs.db
